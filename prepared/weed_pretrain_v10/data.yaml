@@ -1,0 +1,5 @@
+path: /Users/narayanwaraich/Documents/Research Project/prepared/weed_pretrain_v10
+train: images/train
+val: images/val
+names:
+  0: weed

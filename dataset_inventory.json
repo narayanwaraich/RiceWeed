@@ -1,0 +1,926 @@
+[
+  {
+    "name": "A comprehensive dataset of rice field weed detection from Bangladesh 2",
+    "family_key": "a comprehensive dataset of rice field weed detection from bangladesh",
+    "images": 3632,
+    "mask_images": 0,
+    "by_split": {
+      "unsplit": 3632
+    },
+    "formats": [
+      "CLASS_FOLDERS"
+    ],
+    "classes": {},
+    "instances": {
+      "W_CL_06_Ipomoea aquatic": 897,
+      "W_CL_02_Centella asiatica": 404,
+      "W_CL_07_Marsilea minuta": 346,
+      "W_CL_09_Paspalum scrobiculatum": 345,
+      "W_CL_11_Synedrella nodiflora": 345,
+      "W_CL_03_Commelina benghalensis": 316,
+      "W_CL_08_Panicum repens": 294,
+      "W_CL_10_Pteris vittata": 221,
+      "W_CL_04_Cyperus ochraceus": 190,
+      "W_CL_05_Fimbristylis littoralis": 168,
+      "W_CL_01_Alternanthera philoxeroide": 106
+    },
+    "yolo_label_files": 0,
+    "yolo_kinds": {},
+    "coco_files": [],
+    "voc_xml": 0,
+    "csv_headers": [],
+    "yaml_files": [],
+    "notes": [
+      "no annotation files found: looks like image-level classification folders (no boxes)"
+    ],
+    "readme_hints": [],
+    "licence_hints": [],
+    "image_size": {
+      "median_wh": [
+        797,
+        600
+      ],
+      "min_wh": [
+        450,
+        450
+      ],
+      "max_wh": [
+        800,
+        600
+      ],
+      "sampled": 300
+    }
+  },
+  {
+    "name": "Crop Weed Field Image Dataset",
+    "family_key": "crop weed field image dataset",
+    "images": 60,
+    "mask_images": 120,
+    "by_split": {
+      "unsplit": 60
+    },
+    "formats": [
+      "MASKS"
+    ],
+    "classes": {},
+    "instances": {},
+    "yolo_label_files": 0,
+    "yolo_kinds": {},
+    "coco_files": [],
+    "voc_xml": 0,
+    "csv_headers": [],
+    "yaml_files": [
+      "train_test_split.yaml",
+      "annotations/046_annotation.yaml",
+      "annotations/001_annotation.yaml",
+      "annotations/018_annotation.yaml",
+      "annotations/025_annotation.yaml",
+      "annotations/017_annotation.yaml",
+      "annotations/050_annotation.yaml",
+      "annotations/049_annotation.yaml",
+      "annotations/033_annotation.yaml",
+      "annotations/009_annotation.yaml",
+      "annotations/034_annotation.yaml",
+      "annotations/057_annotation.yaml",
+      "annotations/010_annotation.yaml",
+      "annotations/058_annotation.yaml",
+      "annotations/022_annotation.yaml",
+      "annotations/006_annotation.yaml",
+      "annotations/041_annotation.yaml",
+      "annotations/008_annotation.yaml",
+      "annotations/035_annotation.yaml",
+      "annotations/011_annotation.yaml",
+      "annotations/056_annotation.yaml",
+      "annotations/023_annotation.yaml",
+      "annotations/059_annotation.yaml",
+      "annotations/040_annotation.yaml",
+      "annotations/007_annotation.yaml",
+      "annotations/047_annotation.yaml",
+      "annotations/019_annotation.yaml",
+      "annotations/024_annotation.yaml",
+      "annotations/051_annotation.yaml",
+      "annotations/016_annotation.yaml",
+      "annotations/032_annotation.yaml",
+      "annotations/048_annotation.yaml",
+      "annotations/013_annotation.yaml",
+      "annotations/054_annotation.yaml",
+      "annotations/037_annotation.yaml",
+      "annotations/042_annotation.yaml",
+      "annotations/005_annotation.yaml",
+      "annotations/038_annotation.yaml",
+      "annotations/021_annotation.yaml",
+      "annotations/026_annotation.yaml",
+      "annotations/002_annotation.yaml",
+      "annotations/045_annotation.yaml",
+      "annotations/030_annotation.yaml",
+      "annotations/053_annotation.yaml",
+      "annotations/014_annotation.yaml",
+      "annotations/029_annotation.yaml",
+      "annotations/027_annotation.yaml",
+      "annotations/060_annotation.yaml",
+      "annotations/044_annotation.yaml",
+      "annotations/003_annotation.yaml",
+      "annotations/031_annotation.yaml",
+      "annotations/015_annotation.yaml",
+      "annotations/028_annotation.yaml",
+      "annotations/052_annotation.yaml",
+      "annotations/055_annotation.yaml",
+      "annotations/012_annotation.yaml",
+      "annotations/036_annotation.yaml",
+      "annotations/004_annotation.yaml",
+      "annotations/039_annotation.yaml",
+      "annotations/043_annotation.yaml",
+      "annotations/020_annotation.yaml"
+    ],
+    "notes": [
+      "mask sample 047_annotation.png: 3 unique values, e.g. [[0, 0, 0], [0, 255, 0], [255, 0, 0]]",
+      "mask sample 052_annotation.png: 3 unique values, e.g. [[0, 0, 0], [0, 255, 0], [255, 0, 0]]",
+      "mask sample 023_annotation.png: 3 unique values, e.g. [[0, 0, 0], [0, 255, 0], [255, 0, 0]]",
+      "mask sample 036_annotation.png: 3 unique values, e.g. [[0, 0, 0], [0, 255, 0], [255, 0, 0]]",
+      "mask sample 039_annotation.png: 3 unique values, e.g. [[0, 0, 0], [0, 255, 0], [255, 0, 0]]"
+    ],
+    "readme_hints": [
+      "A Crop/Weed Field Image Dataset",
+      "=============",
+      "The Crop/Weed Field Image Dataset (CWFID) accompanies the following publication: \"Sebastian Haug, J\u00f6rn Ostermann: A Crop/Weed Field Image Dataset for the Evaluation of Computer Vision Based Precision Agriculture Tasks, [CVPPP 2014](http://www.plant-phenotyping.org/CVPPP2014) Workshop, [ECCV 2014](http://eccv2014.org)\"",
+      "This dataset comprises field [images](images), vegetation segmentation [masks](masks) and crop/weed plant type [annotations](annotations). The paper provides details, e.g. on the field setting, acquisition conditions, image and ground truth data format.",
+      "Paper"
+    ],
+    "licence_hints": [],
+    "image_size": {
+      "median_wh": [
+        1296,
+        966
+      ],
+      "min_wh": [
+        1296,
+        966
+      ],
+      "max_wh": [
+        1296,
+        966
+      ],
+      "sampled": 60
+    }
+  },
+  {
+    "name": "MH-Weed16An Indian Multiclass Annotated Weed Dataset for Computer Vision Tasks",
+    "family_key": "mh weed16an indian multiclass annotated weed dataset for computer vision tasks",
+    "images": 26718,
+    "mask_images": 0,
+    "by_split": {
+      "unsplit": 26718
+    },
+    "formats": [
+      "VOC",
+      "YOLO"
+    ],
+    "classes": {},
+    "instances": {
+      "lavhala_cyperus_rotundus": 22891,
+      "1": 22739,
+      "lambs_quarter_plant": 22523,
+      "2": 22394,
+      "kena_commplina_benghalensio": 6553,
+      "0": 6512,
+      "Obscure_morning _glory": 2294,
+      "5": 2278,
+      "Little_mallow": 2244,
+      "3": 2217,
+      "moti_dudhi_euphorbia_geneculata_L": 1818,
+      "4": 1804,
+      "Digitaria_sp": 1439,
+      "9": 1425,
+      "8": 836,
+      "choti_dudhi_Euphorbia_hirta": 836,
+      "gajar_gavat_congressgavat": 479,
+      "10": 476,
+      "Sicklepod": 403,
+      "12": 399,
+      "dwarf_cassia": 269,
+      "14": 267,
+      "7": 214,
+      "bilayat_mexicana_argemone": 214,
+      "Asian_pigeonwings": 189,
+      "13": 184,
+      "harali_cynodon_dactylon": 184,
+      "6": 181,
+      "Graceful_sandmat": 129,
+      "11": 126
+    },
+    "yolo_label_files": 6656,
+    "yolo_kinds": {
+      "box": 62052
+    },
+    "coco_files": [],
+    "voc_xml": 6656,
+    "csv_headers": [],
+    "yaml_files": [],
+    "notes": [],
+    "readme_hints": [],
+    "licence_hints": [],
+    "image_size": {
+      "median_wh": [
+        224,
+        224
+      ],
+      "min_wh": [
+        224,
+        224
+      ],
+      "max_wh": [
+        4032,
+        3024
+      ],
+      "sampled": 300
+    },
+    "box_area_fraction": {
+      "median": 0.01,
+      "p10": 0.0016,
+      "p90": 0.0996
+    },
+    "boxes_per_labelled_file": 3.0
+  },
+  {
+    "name": "Multi-Modal Deep Learning Rice (kaggle)",
+    "family_key": "multi modal deep learning rice (kaggle)",
+    "images": 6186,
+    "mask_images": 2205,
+    "by_split": {
+      "unsplit": 5459,
+      "train": 727
+    },
+    "formats": [
+      "MASKS"
+    ],
+    "classes": {},
+    "instances": {},
+    "yolo_label_files": 0,
+    "yolo_kinds": {},
+    "coco_files": [],
+    "voc_xml": 0,
+    "csv_headers": [
+      "IoT_Environmental_Dataset_Sample.csv: Sample_ID,Timestamp,Soil_Moisture_Percent,Temperature_C,Humidity_Percent,Soil_pH,Electrical_Conductivity_mS_cm,Water_Level_cm,Disease_Status,Growth_Stage",
+      "Sentinel2_Multispectral_Dataset_3000.csv: Satellite_ID,Acquisition_Date,Latitude,Longitude,NDVI,EVI,NIR_Reflectance,RED_Reflectance,GREEN_Reflectance,SWIR_Reflectance,Land_Surface_Temperature_C,Crop_Hea",
+      "Rice_Image_Dataset_Metadata.csv: Filename,Class,Path"
+    ],
+    "yaml_files": [],
+    "notes": [
+      "mask sample G1212_3910.jpg: 493939 unique values, e.g. [[0, 1, 0], [0, 1, 22], [0, 2, 7], [0, 2, 9], [0, 6, 0], [0, 6, 11]]",
+      "mask sample G1212_23.jpg: 405786 unique values, e.g. [[0, 0, 0], [0, 0, 2], [0, 0, 4], [0, 0, 5], [0, 0, 7], [0, 0, 9]]",
+      "mask sample G1229_600.jpg: 413276 unique values, e.g. [[0, 0, 0], [0, 0, 2], [0, 0, 4], [0, 0, 5], [0, 0, 7], [0, 0, 8]]",
+      "mask sample G1234_540.jpg: 408380 unique values, e.g. [[0, 0, 0], [0, 0, 2], [0, 0, 4], [0, 0, 5], [0, 0, 7], [0, 0, 8]]",
+      "mask sample G1196_2420.jpg: 418493 unique values, e.g. [[0, 0, 0], [0, 0, 2], [0, 0, 4], [0, 0, 5], [0, 0, 7], [0, 0, 9]]"
+    ],
+    "readme_hints": [],
+    "licence_hints": [],
+    "image_size": {
+      "median_wh": [
+        128,
+        128
+      ],
+      "min_wh": [
+        128,
+        128
+      ],
+      "max_wh": [
+        4160,
+        4160
+      ],
+      "sampled": 300
+    }
+  },
+  {
+    "name": "Rice Field weed BD Dataset_V4",
+    "family_key": "rice field weed bd dataset",
+    "images": 3632,
+    "mask_images": 0,
+    "by_split": {
+      "unsplit": 3632
+    },
+    "formats": [
+      "CLASS_FOLDERS"
+    ],
+    "classes": {},
+    "instances": {
+      "W_CL_06_Ipomoea aquatic": 897,
+      "W_CL_02_Centella asiatica": 404,
+      "W_CL_07_Marsilea minuta": 346,
+      "W_CL_09_Paspalum scrobiculatum": 345,
+      "W_CL_11_Synedrella nodiflora": 345,
+      "W_CL_03_Commelina benghalensis": 316,
+      "W_CL_08_Panicum repens": 294,
+      "W_CL_10_Pteris vittata": 221,
+      "W_CL_04_Cyperus ochraceus": 190,
+      "W_CL_05_Fimbristylis littoralis": 168,
+      "W_CL_01_Alternanthera philoxeroide": 106
+    },
+    "yolo_label_files": 0,
+    "yolo_kinds": {},
+    "coco_files": [],
+    "voc_xml": 0,
+    "csv_headers": [],
+    "yaml_files": [],
+    "notes": [
+      "no annotation files found: looks like image-level classification folders (no boxes)"
+    ],
+    "readme_hints": [],
+    "licence_hints": [],
+    "image_size": {
+      "median_wh": [
+        800,
+        600
+      ],
+      "min_wh": [
+        450,
+        600
+      ],
+      "max_wh": [
+        800,
+        600
+      ],
+      "sampled": 300
+    }
+  },
+  {
+    "name": "Rice_Field_weed_Dataset",
+    "family_key": "rice field weed dataset",
+    "images": 8996,
+    "mask_images": 0,
+    "by_split": {
+      "unsplit": 8996
+    },
+    "formats": [
+      "CLASS_FOLDERS"
+    ],
+    "classes": {},
+    "instances": {
+      "undefined objects": 2560,
+      "clustered rice seed plants": 1437,
+      "single rice seed plants": 1367,
+      "Ipomoea aquatic": 897,
+      "Centella asiatica": 404,
+      "Marsilea minuta": 346,
+      "Paspalum scrobiculatum": 345,
+      "Synedrella nodiflora": 345,
+      "Commelina benghalensis": 316,
+      "Panicum repens": 294,
+      "Pteris vittata": 221,
+      "Cyperus ochraceus": 190,
+      "Fimbristylis littoralis": 168,
+      "Alternanthera philoxeroide": 106
+    },
+    "yolo_label_files": 0,
+    "yolo_kinds": {},
+    "coco_files": [],
+    "voc_xml": 0,
+    "csv_headers": [],
+    "yaml_files": [],
+    "notes": [
+      "no annotation files found: looks like image-level classification folders (no boxes)"
+    ],
+    "readme_hints": [],
+    "licence_hints": [],
+    "image_size": {
+      "median_wh": [
+        224,
+        224
+      ],
+      "min_wh": [
+        224,
+        224
+      ],
+      "max_wh": [
+        800,
+        600
+      ],
+      "sampled": 300
+    }
+  },
+  {
+    "name": "Self",
+    "family_key": "self",
+    "images": 291,
+    "mask_images": 0,
+    "by_split": {
+      "unsplit": 291
+    },
+    "formats": [
+      "UNKNOWN"
+    ],
+    "classes": {},
+    "instances": {},
+    "yolo_label_files": 0,
+    "yolo_kinds": {},
+    "coco_files": [],
+    "voc_xml": 0,
+    "csv_headers": [],
+    "yaml_files": [],
+    "notes": [],
+    "readme_hints": [],
+    "licence_hints": [],
+    "image_size": {
+      "median_wh": [
+        4032,
+        3024
+      ],
+      "min_wh": [
+        4032,
+        3024
+      ],
+      "max_wh": [
+        4032,
+        3024
+      ],
+      "sampled": 291
+    }
+  },
+  {
+    "name": "Weed in paddy field.v5-v-last1.coco",
+    "family_key": "weed in paddy field",
+    "images": 535,
+    "mask_images": 0,
+    "by_split": {
+      "val": 54,
+      "test": 53,
+      "train": 428
+    },
+    "formats": [
+      "COCO"
+    ],
+    "classes": {},
+    "instances": {
+      "Weed": 3601
+    },
+    "yolo_label_files": 0,
+    "yolo_kinds": {},
+    "coco_files": [
+      {
+        "file": "valid/_annotations.coco.json",
+        "images": 54,
+        "annotations": 396,
+        "categories": [
+          "weed-paddy",
+          "Weed"
+        ],
+        "segmentation_present": true
+      },
+      {
+        "file": "test/_annotations.coco.json",
+        "images": 53,
+        "annotations": 479,
+        "categories": [
+          "weed-paddy",
+          "Weed"
+        ],
+        "segmentation_present": true
+      },
+      {
+        "file": "train/_annotations.coco.json",
+        "images": 428,
+        "annotations": 2726,
+        "categories": [
+          "weed-paddy",
+          "Weed"
+        ],
+        "segmentation_present": true
+      }
+    ],
+    "voc_xml": 0,
+    "csv_headers": [],
+    "yaml_files": [],
+    "notes": [],
+    "readme_hints": [
+      "Weed in paddy field - v5 V LAST1",
+      "==============================",
+      "This dataset was exported via roboflow.com on August 8, 2026 at 7:23 AM GMT",
+      "Roboflow is an end-to-end computer vision platform that helps you",
+      "* collaborate with your team on computer vision projects",
+      "# Weed in paddy field > V LAST1",
+      "https://universe.roboflow.com/zora-world/weed-in-paddy-field-cigcb",
+      "Provided by a Roboflow user",
+      "License: BY-NC-SA 4.0"
+    ],
+    "licence_hints": [],
+    "image_size": {
+      "median_wh": [
+        640,
+        640
+      ],
+      "min_wh": [
+        640,
+        640
+      ],
+      "max_wh": [
+        640,
+        640
+      ],
+      "sampled": 300
+    },
+    "annotations_per_image": 6.73
+  },
+  {
+    "name": "WeedInRiceField (kaggle Ishon Panda 22BAI1046 )",
+    "family_key": "weedinricefield (kaggle ishon panda 22bai1046 )",
+    "images": 969,
+    "mask_images": 0,
+    "by_split": {
+      "val": 144,
+      "test": 144,
+      "train": 681
+    },
+    "formats": [
+      "UNKNOWN"
+    ],
+    "classes": {},
+    "instances": {},
+    "yolo_label_files": 0,
+    "yolo_kinds": {},
+    "coco_files": [],
+    "voc_xml": 0,
+    "csv_headers": [
+      "_annotations.csv: filename,width,height,class,xmin,ymin,xmax,ymax",
+      "_annotations.csv: filename,width,height,class,xmin,ymin,xmax,ymax",
+      "_annotations.csv: filename,width,height,class,xmin,ymin,xmax,ymax"
+    ],
+    "yaml_files": [],
+    "notes": [],
+    "readme_hints": [
+      "Weed in paddy field - v2 2024-05-28 3:23pm",
+      "==============================",
+      "This dataset was exported via roboflow.com on May 28, 2024 at 12:04 PM GMT",
+      "Roboflow is an end-to-end computer vision platform that helps you",
+      "* collaborate with your team on computer vision projects",
+      "# Weed in paddy field > 2024-05-28 3:23pm",
+      "https://universe.roboflow.com/weed-6xqmy/weed-in-paddy-field",
+      "Provided by a Roboflow user",
+      "License: BY-NC-SA 4.0"
+    ],
+    "licence_hints": [],
+    "image_size": {
+      "median_wh": [
+        640,
+        640
+      ],
+      "min_wh": [
+        640,
+        640
+      ],
+      "max_wh": [
+        640,
+        640
+      ],
+      "sampled": 300
+    }
+  },
+  {
+    "name": "paddy-Weed.v1i.coco",
+    "family_key": "paddy weed",
+    "images": 1300,
+    "mask_images": 0,
+    "by_split": {
+      "val": 260,
+      "test": 130,
+      "train": 910
+    },
+    "formats": [
+      "COCO"
+    ],
+    "classes": {},
+    "instances": {
+      "0": 1212,
+      "1": 860
+    },
+    "yolo_label_files": 0,
+    "yolo_kinds": {},
+    "coco_files": [
+      {
+        "file": "valid/_annotations.coco.json",
+        "images": 260,
+        "annotations": 463,
+        "categories": [
+          "objects",
+          "0",
+          "1"
+        ],
+        "segmentation_present": false
+      },
+      {
+        "file": "test/_annotations.coco.json",
+        "images": 130,
+        "annotations": 189,
+        "categories": [
+          "objects",
+          "0",
+          "1"
+        ],
+        "segmentation_present": false
+      },
+      {
+        "file": "train/_annotations.coco.json",
+        "images": 910,
+        "annotations": 1420,
+        "categories": [
+          "objects",
+          "0",
+          "1"
+        ],
+        "segmentation_present": false
+      }
+    ],
+    "voc_xml": 0,
+    "csv_headers": [],
+    "yaml_files": [],
+    "notes": [],
+    "readme_hints": [
+      "paddy-Weed - v1 2026-01-10 11:07pm",
+      "==============================",
+      "This dataset was exported via roboflow.com on July 19, 2026 at 12:38 PM GMT",
+      "Roboflow is an end-to-end computer vision platform that helps you",
+      "* collaborate with your team on computer vision projects",
+      "# paddy-Weed > 2026-01-10 11:07pm",
+      "https://universe.roboflow.com/dhamodhar-yfmsl/paddy-weed-prcva",
+      "Provided by a Roboflow user",
+      "License: CC BY 4.0"
+    ],
+    "licence_hints": [],
+    "image_size": {
+      "median_wh": [
+        512,
+        512
+      ],
+      "min_wh": [
+        512,
+        512
+      ],
+      "max_wh": [
+        512,
+        512
+      ],
+      "sampled": 300
+    },
+    "annotations_per_image": 1.59
+  },
+  {
+    "name": "paddy-Weed.v1i.yolov8",
+    "family_key": "paddy weed",
+    "images": 1300,
+    "mask_images": 0,
+    "by_split": {
+      "train": 910,
+      "test": 130,
+      "val": 260
+    },
+    "formats": [
+      "YOLO"
+    ],
+    "classes": {
+      "0": "0",
+      "1": "1"
+    },
+    "instances": {
+      "0": 1212,
+      "1": 860
+    },
+    "yolo_label_files": 1300,
+    "yolo_kinds": {
+      "box": 2072
+    },
+    "coco_files": [],
+    "voc_xml": 0,
+    "csv_headers": [],
+    "yaml_files": [
+      "data.yaml"
+    ],
+    "notes": [],
+    "readme_hints": [
+      "paddy-Weed - v1 2026-01-10 11:07pm",
+      "==============================",
+      "This dataset was exported via roboflow.com on February 2, 2026 at 12:41 PM GMT",
+      "Roboflow is an end-to-end computer vision platform that helps you",
+      "* collaborate with your team on computer vision projects",
+      "# paddy-Weed > 2026-01-10 11:07pm",
+      "https://universe.roboflow.com/dhamodhar-yfmsl/paddy-weed-prcva",
+      "Provided by a Roboflow user",
+      "License: CC BY 4.0"
+    ],
+    "licence_hints": [
+      "Roboflow: project=paddy-weed-prcva v1 licence=CC BY 4.0 url=https://universe.roboflow.com/dhamodhar-yfmsl/paddy-weed-prcva/dataset/1"
+    ],
+    "image_size": {
+      "median_wh": [
+        512,
+        512
+      ],
+      "min_wh": [
+        512,
+        512
+      ],
+      "max_wh": [
+        512,
+        512
+      ],
+      "sampled": 300
+    },
+    "box_area_fraction": {
+      "median": 0.2689,
+      "p10": 0.0067,
+      "p90": 0.7302
+    },
+    "boxes_per_labelled_file": 1.59
+  },
+  {
+    "name": "rice seedling and weed dataset",
+    "family_key": "rice seedling and weed dataset",
+    "images": 448,
+    "mask_images": 0,
+    "by_split": {
+      "unsplit": 448
+    },
+    "formats": [
+      "CLASS_FOLDERS"
+    ],
+    "classes": {},
+    "instances": {
+      "image": 224,
+      "PixelLabelData": 224
+    },
+    "yolo_label_files": 0,
+    "yolo_kinds": {},
+    "coco_files": [],
+    "voc_xml": 0,
+    "csv_headers": [],
+    "yaml_files": [],
+    "notes": [
+      "no annotation files found: looks like image-level classification folders (no boxes)"
+    ],
+    "readme_hints": [],
+    "licence_hints": [],
+    "image_size": {
+      "median_wh": [
+        912,
+        1024
+      ],
+      "min_wh": [
+        912,
+        1024
+      ],
+      "max_wh": [
+        912,
+        1024
+      ],
+      "sampled": 300
+    }
+  },
+  {
+    "name": "weed-in-paddy-field.v10i.coco",
+    "family_key": "weed in paddy field",
+    "images": 3241,
+    "mask_images": 0,
+    "by_split": {
+      "val": 203,
+      "test": 203,
+      "train": 2835
+    },
+    "formats": [
+      "COCO"
+    ],
+    "classes": {},
+    "instances": {
+      "weeds": 13526
+    },
+    "yolo_label_files": 0,
+    "yolo_kinds": {},
+    "coco_files": [
+      {
+        "file": "valid/_annotations.coco.json",
+        "images": 203,
+        "annotations": 847,
+        "categories": [
+          "weeds-JbE3",
+          "weeds"
+        ],
+        "segmentation_present": true
+      },
+      {
+        "file": "test/_annotations.coco.json",
+        "images": 203,
+        "annotations": 786,
+        "categories": [
+          "weeds-JbE3",
+          "weeds"
+        ],
+        "segmentation_present": true
+      },
+      {
+        "file": "train/_annotations.coco.json",
+        "images": 2835,
+        "annotations": 11893,
+        "categories": [
+          "weeds-JbE3",
+          "weeds"
+        ],
+        "segmentation_present": true
+      }
+    ],
+    "voc_xml": 0,
+    "csv_headers": [],
+    "yaml_files": [],
+    "notes": [],
+    "readme_hints": [
+      "weed-in-paddy-field - v10 2024-11-19 10:07pm",
+      "==============================",
+      "This dataset was exported via roboflow.com on July 12, 2025 at 5:13 PM GMT",
+      "Roboflow is an end-to-end computer vision platform that helps you",
+      "* collaborate with your team on computer vision projects",
+      "# weed-in-paddy-field > 2024-11-19 10:07pm",
+      "https://universe.roboflow.com/main-otq0a/weed-in-paddy-field-wmjlr",
+      "Provided by a Roboflow user",
+      "License: CC BY 4.0"
+    ],
+    "licence_hints": [],
+    "image_size": {
+      "median_wh": [
+        640,
+        640
+      ],
+      "min_wh": [
+        640,
+        640
+      ],
+      "max_wh": [
+        640,
+        640
+      ],
+      "sampled": 300
+    },
+    "annotations_per_image": 4.17
+  },
+  {
+    "name": "weed-in-paddy-field.v10i.yolov8",
+    "family_key": "weed in paddy field",
+    "images": 3241,
+    "mask_images": 0,
+    "by_split": {
+      "train": 2835,
+      "test": 203,
+      "val": 203
+    },
+    "formats": [
+      "YOLO"
+    ],
+    "classes": {
+      "0": "weeds"
+    },
+    "instances": {
+      "weeds": 13526
+    },
+    "yolo_label_files": 3241,
+    "yolo_kinds": {
+      "polygon": 8639,
+      "box": 4887
+    },
+    "coco_files": [],
+    "voc_xml": 0,
+    "csv_headers": [],
+    "yaml_files": [
+      "data.yaml"
+    ],
+    "notes": [],
+    "readme_hints": [
+      "weed-in-paddy-field - v10 2024-11-19 10:07pm",
+      "==============================",
+      "This dataset was exported via roboflow.com on November 19, 2024 at 4:39 PM GMT",
+      "Roboflow is an end-to-end computer vision platform that helps you",
+      "* collaborate with your team on computer vision projects",
+      "# weed-in-paddy-field > 2024-11-19 10:07pm",
+      "https://universe.roboflow.com/main-otq0a/weed-in-paddy-field-wmjlr",
+      "Provided by a Roboflow user",
+      "License: CC BY 4.0"
+    ],
+    "licence_hints": [
+      "Roboflow: project=weed-in-paddy-field-wmjlr v10 licence=CC BY 4.0 url=https://universe.roboflow.com/main-otq0a/weed-in-paddy-field-wmjlr/dataset/10"
+    ],
+    "image_size": {
+      "median_wh": [
+        640,
+        640
+      ],
+      "min_wh": [
+        640,
+        640
+      ],
+      "max_wh": [
+        640,
+        640
+      ],
+      "sampled": 300
+    },
+    "box_area_fraction": {
+      "median": 0.0387,
+      "p10": 0.009,
+      "p90": 0.1399
+    },
+    "boxes_per_labelled_file": 4.17
+  }
+]

@@ -1,0 +1,5 @@
+# This directory is a Syncthing folder marker.
+# Do not delete.
+
+folderID: v5kyb-e34sa
+created: 2026-08-08T12:28:16+05:30

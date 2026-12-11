@@ -1,0 +1,28 @@
+# Datasets
+Datasets/
+data/**/*.jpg
+data/**/*.JPG
+data/**/*.jpeg
+prepared/**/*.jpg
+prepared/**/*.JPG
+prepared/**/*.jpeg
+
+# YOLO26 weights & exported edge artifacts
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.mlpackage/
+*_openvino_model/
+
+# Ultralytics training, val, and predict outputs
+/runs/
+wandb/
+
+# Python & environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
