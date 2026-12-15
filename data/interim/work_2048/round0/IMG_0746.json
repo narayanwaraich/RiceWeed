@@ -1,0 +1,130 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1535.0,
+          0.0
+        ],
+        [
+          1535.0,
+          1348.0
+        ],
+        [
+          0.0,
+          1348.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          -0.8779761904761472,
+          1106.5959672619047
+        ],
+        [
+          1535.0,
+          1106.5959672619047
+        ],
+        [
+          1535.0,
+          2047.0
+        ],
+        [
+          -0.8779761904761472,
+          2047.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          1284.7143258062656,
+          958.8469700981066
+        ],
+        [
+          1536.0,
+          958.8469700981066
+        ],
+        [
+          1536.0,
+          1258.896917021224
+        ],
+        [
+          1284.7143258062656,
+          1258.896917021224
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          1300.7277005920298,
+          1959.4504171614108
+        ],
+        [
+          1535.0,
+          1959.4504171614108
+        ],
+        [
+          1535.0,
+          2048.0
+        ],
+        [
+          1300.7277005920298,
+          2048.0
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0746.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

@@ -1,0 +1,99 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          199.6800000000001,
+          0.0
+        ],
+        [
+          1520.6399999999999,
+          0.0
+        ],
+        [
+          1520.6399999999999,
+          1474.56
+        ],
+        [
+          199.6800000000001,
+          1474.56
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          983.04
+        ],
+        [
+          1105.92,
+          983.04
+        ],
+        [
+          1105.92,
+          2048.0
+        ],
+        [
+          0.0,
+          2048.0
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          890.8800000000001,
+          1024.0
+        ],
+        [
+          1536.0,
+          1024.0
+        ],
+        [
+          1536.0,
+          2048.0
+        ],
+        [
+          890.8800000000001,
+          2048.0
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0630.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

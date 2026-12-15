@@ -1,0 +1,129 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1536.0,
+          0.0
+        ],
+        [
+          1536.0,
+          2027.52
+        ],
+        [
+          0.0,
+          2027.52
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          1474.56
+        ],
+        [
+          675.84,
+          1474.56
+        ],
+        [
+          675.84,
+          2048.0
+        ],
+        [
+          0.0,
+          2048.0
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          1152.0,
+          1433.6
+        ],
+        [
+          1536.0,
+          1433.6
+        ],
+        [
+          1536.0,
+          2007.04
+        ],
+        [
+          1152.0,
+          2007.04
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          1167.3600000000001,
+          327.67999999999995
+        ],
+        [
+          1520.6399999999999,
+          327.67999999999995
+        ],
+        [
+          1520.6399999999999,
+          860.16
+        ],
+        [
+          1167.3600000000001,
+          860.16
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0730.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

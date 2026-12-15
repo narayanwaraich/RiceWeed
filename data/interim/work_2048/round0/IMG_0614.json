@@ -1,0 +1,129 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          434.69144947643576,
+          0.0
+        ],
+        [
+          972.5374316192924,
+          0.0
+        ],
+        [
+          972.5374316192924,
+          849.2403970790142
+        ],
+        [
+          434.69144947643576,
+          849.2403970790142
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          1140.0954625170132,
+          0.0
+        ],
+        [
+          1269.1890055622382,
+          0.0
+        ],
+        [
+          1269.1890055622382,
+          210.92319093052566
+        ],
+        [
+          1140.0954625170132,
+          210.92319093052566
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "uncertain",
+      "score": null,
+      "points": [
+        [
+          234.22176941691214,
+          476.96733160282406
+        ],
+        [
+          1536.0,
+          476.96733160282406
+        ],
+        [
+          1536.0,
+          2048.0
+        ],
+        [
+          234.22176941691214,
+          2048.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "uncertain",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          614.4000000000001,
+          0.0
+        ],
+        [
+          614.4000000000001,
+          2048.0
+        ],
+        [
+          0.0,
+          2048.0
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0614.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

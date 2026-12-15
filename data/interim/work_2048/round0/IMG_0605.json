@@ -1,0 +1,102 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          82.0,
+          0.0
+        ],
+        [
+          878.4073660714287,
+          0.0
+        ],
+        [
+          878.4073660714287,
+          1379.0316220238094
+        ],
+        [
+          82.0,
+          1379.0316220238094
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          472.54528656791877,
+          1223.2080380895077
+        ],
+        [
+          520.2684210296,
+          1223.2080380895077
+        ],
+        [
+          520.2684210296,
+          1359.9622772325324
+        ],
+        [
+          472.54528656791877,
+          1359.9622772325324
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          891.8578184818225,
+          1579.260526681269
+        ],
+        [
+          955.395545575588,
+          1579.260526681269
+        ],
+        [
+          955.395545575588,
+          1716.6203171816892
+        ],
+        [
+          891.8578184818225,
+          1716.6203171816892
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0605.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

@@ -1,0 +1,130 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          325.23392038442717,
+          168.0
+        ],
+        [
+          1535.0,
+          168.0
+        ],
+        [
+          1535.0,
+          1369.5210543303801
+        ],
+        [
+          325.23392038442717,
+          1369.5210543303801
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          1074.7039751230764,
+          378.7665866905826
+        ],
+        [
+          1536.0,
+          378.7665866905826
+        ],
+        [
+          1536.0,
+          1101.2921671707081
+        ],
+        [
+          1074.7039751230764,
+          1101.2921671707081
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          1176.6239879412778,
+          1504.2345320332477
+        ],
+        [
+          1296.477319710868,
+          1504.2345320332477
+        ],
+        [
+          1296.477319710868,
+          1635.960388275505
+        ],
+        [
+          1176.6239879412778,
+          1635.960388275505
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          1414.2085856444796,
+          1812.8846690799858
+        ],
+        [
+          1497.4661426441671,
+          1812.8846690799858
+        ],
+        [
+          1497.4661426441671,
+          1925.1200000000001
+        ],
+        [
+          1414.2085856444796,
+          1925.1200000000001
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0527.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

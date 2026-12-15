@@ -1,0 +1,217 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          890.8800000000001,
+          0.0
+        ],
+        [
+          1535.0,
+          0.0
+        ],
+        [
+          1535.0,
+          544.0
+        ],
+        [
+          890.8800000000001,
+          544.0
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          1447.5079370308777
+        ],
+        [
+          461.7331069882798,
+          1447.5079370308777
+        ],
+        [
+          461.7331069882798,
+          2047.0
+        ],
+        [
+          0.0,
+          2047.0
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          329.15439410632854,
+          0.0
+        ],
+        [
+          573.4199492686013,
+          0.0
+        ],
+        [
+          573.4199492686013,
+          273.1063165800259
+        ],
+        [
+          329.15439410632854,
+          273.1063165800259
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          552.96,
+          0.0
+        ],
+        [
+          552.96,
+          593.92
+        ],
+        [
+          0.0,
+          593.92
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          409.5999999999999
+        ],
+        [
+          1520.6399999999999,
+          409.5999999999999
+        ],
+        [
+          1520.6399999999999,
+          1536.0
+        ],
+        [
+          0.0,
+          1536.0
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          904.8867193845583,
+          1449.336829551541
+        ],
+        [
+          1536.0,
+          1449.336829551541
+        ],
+        [
+          1536.0,
+          2048.0
+        ],
+        [
+          904.8867193845583,
+          2048.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          709.6539014223433,
+          1485.5180520549727
+        ],
+        [
+          1495.4229311667934,
+          1485.5180520549727
+        ],
+        [
+          1495.4229311667934,
+          1721.3533259695937
+        ],
+        [
+          709.6539014223433,
+          1721.3533259695937
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0631.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

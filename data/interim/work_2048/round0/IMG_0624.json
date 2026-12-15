@@ -1,0 +1,128 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          328.9848696921148,
+          0.0
+        ],
+        [
+          328.9848696921148,
+          894.4445121380724
+        ],
+        [
+          0.0,
+          894.4445121380724
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          458.84190953549034,
+          198.4375715763799
+        ],
+        [
+          1535.0,
+          198.4375715763799
+        ],
+        [
+          1535.0,
+          1546.0
+        ],
+        [
+          458.84190953549034,
+          1546.0
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          395.198166914475,
+          370.99121455874183
+        ],
+        [
+          1292.178037938767,
+          370.99121455874183
+        ],
+        [
+          1292.178037938767,
+          1085.0337577593423
+        ],
+        [
+          395.198166914475,
+          1085.0337577593423
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          317.4740430580333,
+          1378.3981923461624
+        ],
+        [
+          768.0,
+          1378.3981923461624
+        ],
+        [
+          768.0,
+          1823.7235689269528
+        ],
+        [
+          317.4740430580333,
+          1823.7235689269528
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0624.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

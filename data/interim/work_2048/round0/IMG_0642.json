@@ -1,0 +1,216 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          619.1023945104392,
+          -0.28327678445808147
+        ],
+        [
+          1060.0998038342013,
+          -0.28327678445808147
+        ],
+        [
+          1060.0998038342013,
+          147.72509968673435
+        ],
+        [
+          619.1023945104392,
+          147.72509968673435
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          1263.29890284269,
+          0.0
+        ],
+        [
+          1536.0,
+          0.0
+        ],
+        [
+          1536.0,
+          566.1535965879755
+        ],
+        [
+          1263.29890284269,
+          566.1535965879755
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          286.72
+        ],
+        [
+          1520.6399999999999,
+          286.72
+        ],
+        [
+          1520.6399999999999,
+          1863.68
+        ],
+        [
+          0.0,
+          1863.68
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          40.96000000000001
+        ],
+        [
+          354.1346133617618,
+          40.96000000000001
+        ],
+        [
+          354.1346133617618,
+          347.20932845853207
+        ],
+        [
+          0.0,
+          347.20932845853207
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          1228.8000000000002,
+          819.2
+        ],
+        [
+          1536.0,
+          819.2
+        ],
+        [
+          1536.0,
+          1310.72
+        ],
+        [
+          1228.8000000000002,
+          1310.72
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          295.0,
+          1828.8702252095015
+        ],
+        [
+          600.1202772816044,
+          1828.8702252095015
+        ],
+        [
+          600.1202772816044,
+          2047.0
+        ],
+        [
+          295.0,
+          2047.0
+        ]
+      ],
+      "group_id": null,
+      "description": null,
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          676.1927117198131,
+          1894.6095262667366
+        ],
+        [
+          801.6753801572821,
+          1894.6095262667366
+        ],
+        [
+          801.6753801572821,
+          2035.296885042208
+        ],
+        [
+          676.1927117198131,
+          2035.296885042208
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0642.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}
