@@ -1,0 +1,162 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1012.583333333333,
+          0.0
+        ],
+        [
+          1012.583333333333,
+          759.6361607142858
+        ],
+        [
+          0.0,
+          759.6361607142858
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          1085.9838169642858
+        ],
+        [
+          1536.0,
+          1085.9838169642858
+        ],
+        [
+          1536.0,
+          2047.0
+        ],
+        [
+          0.0,
+          2047.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          469.32700892857133
+        ],
+        [
+          1536.0,
+          469.32700892857133
+        ],
+        [
+          1536.0,
+          2048.0
+        ],
+        [
+          0.0,
+          2048.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          1203.149739583333,
+          147.70693824404748
+        ],
+        [
+          1536.0,
+          147.70693824404748
+        ],
+        [
+          1536.0,
+          510.0429687499999
+        ],
+        [
+          1203.149739583333,
+          510.0429687499999
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          918.2618117559521,
+          0.0
+        ],
+        [
+          1292.8531436011904,
+          0.0
+        ],
+        [
+          1292.8531436011904,
+          494.13020833333326
+        ],
+        [
+          918.2618117559521,
+          494.13020833333326
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0638.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

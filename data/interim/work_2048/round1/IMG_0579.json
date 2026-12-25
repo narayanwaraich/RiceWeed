@@ -1,0 +1,42 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.5956,
+      "points": [
+        [
+          306.5446967512595,
+          856.626148762829
+        ],
+        [
+          1116.7027076453237,
+          856.626148762829
+        ],
+        [
+          1116.7027076453237,
+          1767.1957138966777
+        ],
+        [
+          306.5446967512595,
+          1767.1957138966777
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0579.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

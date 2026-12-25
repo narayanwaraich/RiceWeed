@@ -1,0 +1,102 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.3005,
+      "points": [
+        [
+          4.281054973602295,
+          1409.934101479622
+        ],
+        [
+          959.996082646742,
+          1409.934101479622
+        ],
+        [
+          959.996082646742,
+          1674.9003797230416
+        ],
+        [
+          4.281054973602295,
+          1674.9003797230416
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          1225.109840989509,
+          1365.164750171878
+        ],
+        [
+          1536.0,
+          1365.164750171878
+        ],
+        [
+          1536.0,
+          1433.8357368392421
+        ],
+        [
+          1225.109840989509,
+          1433.8357368392421
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          904.3567680942499
+        ],
+        [
+          792.4252870824266,
+          904.3567680942499
+        ],
+        [
+          792.4252870824266,
+          1101.5362477680947
+        ],
+        [
+          0.0,
+          1101.5362477680947
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0588.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

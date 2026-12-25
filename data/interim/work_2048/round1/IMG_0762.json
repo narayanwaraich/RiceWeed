@@ -1,0 +1,132 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.4096,
+      "points": [
+        [
+          952.0624607717957,
+          2.01953125
+        ],
+        [
+          1536.0,
+          2.01953125
+        ],
+        [
+          1536.0,
+          408.98445185099445
+        ],
+        [
+          952.0624607717957,
+          408.98445185099445
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          246.87279060746707,
+          0.0
+        ],
+        [
+          831.6026888960109,
+          0.0
+        ],
+        [
+          831.6026888960109,
+          491.5071861295861
+        ],
+        [
+          246.87279060746707,
+          491.5071861295861
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          275.35533898138584,
+          0.0
+        ],
+        [
+          275.35533898138584,
+          722.871592199657
+        ],
+        [
+          0.0,
+          722.871592199657
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1536.0,
+          0.0
+        ],
+        [
+          1536.0,
+          1388.2143551644676
+        ],
+        [
+          0.0,
+          1388.2143551644676
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0762.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

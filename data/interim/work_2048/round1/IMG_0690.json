@@ -1,0 +1,132 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.6421,
+      "points": [
+        [
+          1218.8489307625027,
+          0.0
+        ],
+        [
+          1536.0,
+          0.0
+        ],
+        [
+          1536.0,
+          537.143756787543
+        ],
+        [
+          1218.8489307625027,
+          537.143756787543
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.4395,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          501.7935682715953,
+          0.0
+        ],
+        [
+          501.7935682715953,
+          355.35764445049574
+        ],
+        [
+          0.0,
+          355.35764445049574
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.311,
+      "points": [
+        [
+          970.0,
+          916.0
+        ],
+        [
+          1535.0,
+          916.0
+        ],
+        [
+          1535.0,
+          2047.0
+        ],
+        [
+          970.0,
+          2047.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.2677,
+      "points": [
+        [
+          8.829768035678626,
+          0.3270102804305566
+        ],
+        [
+          1019.8298356763709,
+          0.3270102804305566
+        ],
+        [
+          1019.8298356763709,
+          1923.0813392847588
+        ],
+        [
+          8.829768035678626,
+          1923.0813392847588
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0690.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

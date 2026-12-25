@@ -1,0 +1,132 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.3089,
+      "points": [
+        [
+          138.17291420700496,
+          269.7064960510191
+        ],
+        [
+          937.6267156139314,
+          269.7064960510191
+        ],
+        [
+          937.6267156139314,
+          1645.416723323746
+        ],
+        [
+          138.17291420700496,
+          1645.416723323746
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.2508,
+      "points": [
+        [
+          1306.4191703009656,
+          613.6093114034984
+        ],
+        [
+          1398.469510022349,
+          613.6093114034984
+        ],
+        [
+          1398.469510022349,
+          965.4712500592793
+        ],
+        [
+          1306.4191703009656,
+          965.4712500592793
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          170.58987171156144,
+          0.0
+        ],
+        [
+          214.10333727357198,
+          0.0
+        ],
+        [
+          214.10333727357198,
+          235.98186527848316
+        ],
+        [
+          170.58987171156144,
+          235.98186527848316
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          914.6432394563268,
+          0.0
+        ],
+        [
+          1065.5437068025226,
+          0.0
+        ],
+        [
+          1065.5437068025226,
+          286.16129973046293
+        ],
+        [
+          914.6432394563268,
+          286.16129973046293
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0591.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

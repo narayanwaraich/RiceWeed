@@ -1,0 +1,132 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.2995,
+      "points": [
+        [
+          903.2247600379831,
+          -0.7961128674002111
+        ],
+        [
+          1536.4216721795608,
+          -0.7961128674002111
+        ],
+        [
+          1536.4216721795608,
+          1080.9694622084553
+        ],
+        [
+          903.2247600379831,
+          1080.9694622084553
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          86.48626515570561,
+          0.0
+        ],
+        [
+          594.2424826109274,
+          0.0
+        ],
+        [
+          594.2424826109274,
+          821.561561694244
+        ],
+        [
+          86.48626515570561,
+          821.561561694244
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1119.3130013810487,
+          0.0
+        ],
+        [
+          1119.3130013810487,
+          1788.2969189878072
+        ],
+        [
+          0.0,
+          1788.2969189878072
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          1023.5298813637576,
+          1059.7480782774855
+        ],
+        [
+          1536.0,
+          1059.7480782774855
+        ],
+        [
+          1536.0,
+          1746.5094683399645
+        ],
+        [
+          1023.5298813637576,
+          1746.5094683399645
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0717.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

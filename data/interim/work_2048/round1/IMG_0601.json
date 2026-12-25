@@ -1,0 +1,72 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          272.3069559273364,
+          1388.2436799734623
+        ],
+        [
+          387.36314545118864,
+          1388.2436799734623
+        ],
+        [
+          387.36314545118864,
+          1485.0805403745164
+        ],
+        [
+          272.3069559273364,
+          1485.0805403745164
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          512.7706877118551,
+          1498.4990703465446
+        ],
+        [
+          749.2189362560695,
+          1498.4990703465446
+        ],
+        [
+          749.2189362560695,
+          1686.8415333262853
+        ],
+        [
+          512.7706877118551,
+          1686.8415333262853
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0601.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

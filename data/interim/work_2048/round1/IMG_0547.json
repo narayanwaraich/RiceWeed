@@ -1,0 +1,102 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.3188,
+      "points": [
+        [
+          590.0,
+          808.730514320034
+        ],
+        [
+          1415.215932240013,
+          808.730514320034
+        ],
+        [
+          1415.215932240013,
+          2047.0
+        ],
+        [
+          590.0,
+          2047.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          556.186546708811,
+          588.4506484386698
+        ],
+        [
+          885.5362025344571,
+          588.4506484386698
+        ],
+        [
+          885.5362025344571,
+          1897.9552960809724
+        ],
+        [
+          556.186546708811,
+          1897.9552960809724
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          1571.6984162958124
+        ],
+        [
+          75.77546039928734,
+          1571.6984162958124
+        ],
+        [
+          75.77546039928734,
+          1731.1943240339076
+        ],
+        [
+          0.0,
+          1731.1943240339076
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0547.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

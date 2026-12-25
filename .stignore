@@ -1,0 +1,33 @@
+// Syncthing conflict copies (keep visible locally if needed, or remove from ignore)
+*.sync-conflict-*
+
+// Git metadata & OS junk
+.git
+.DS_Store
+Thumbs.db
+
+// Python & virtual environments
+__pycache__
+*.py[cod]
+.venv
+venv
+.env
+
+// Ultralytics training, val, and predict outputs
+runs
+wandb
+
+// YOLO26 weights & exported edge artifacts
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+*.mlpackage
+*_openvino_model
+
+// Datasets: ignore everything, then re-allow round1 labeling folder
+!/data/interim/work_2048/**
+Datasets
+data
+prepared

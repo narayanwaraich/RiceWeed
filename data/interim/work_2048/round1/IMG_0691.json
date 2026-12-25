@@ -1,0 +1,102 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": 0.5338,
+      "points": [
+        [
+          1210.2525077956475,
+          1924.7473151076208
+        ],
+        [
+          1363.0,
+          1924.7473151076208
+        ],
+        [
+          1363.0,
+          2047.0
+        ],
+        [
+          1210.2525077956475,
+          2047.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.5059,
+      "points": [
+        [
+          507.0450983267845,
+          138.5075225830078
+        ],
+        [
+          1100.0581532241658,
+          138.5075225830078
+        ],
+        [
+          1100.0581532241658,
+          1134.0965634069537
+        ],
+        [
+          507.0450983267845,
+          1134.0965634069537
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.2892,
+      "points": [
+        [
+          3.3748536109924316,
+          268.8999938964844
+        ],
+        [
+          226.8546943005199,
+          268.8999938964844
+        ],
+        [
+          226.8546943005199,
+          710.4976947240217
+        ],
+        [
+          3.3748536109924316,
+          710.4976947240217
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0691.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

@@ -1,0 +1,102 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.3029,
+      "points": [
+        [
+          42.662730979498235,
+          0.0
+        ],
+        [
+          926.444789923559,
+          0.0
+        ],
+        [
+          926.444789923559,
+          693.6080775793516
+        ],
+        [
+          42.662730979498235,
+          693.6080775793516
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          1290.6042890145006,
+          0.0
+        ],
+        [
+          1324.3992256080849,
+          0.0
+        ],
+        [
+          1324.3992256080849,
+          86.86826952239494
+        ],
+        [
+          1290.6042890145006,
+          86.86826952239494
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          697.6863387246674
+        ],
+        [
+          1086.4117247543181,
+          697.6863387246674
+        ],
+        [
+          1086.4117247543181,
+          1608.0406194301877
+        ],
+        [
+          0.0,
+          1608.0406194301877
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0589.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

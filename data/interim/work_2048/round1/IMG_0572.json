@@ -1,0 +1,102 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.3502,
+      "points": [
+        [
+          962.4260610245606,
+          1589.972855621017
+        ],
+        [
+          1401.0,
+          1589.972855621017
+        ],
+        [
+          1401.0,
+          2047.0
+        ],
+        [
+          962.4260610245606,
+          2047.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.2927,
+      "points": [
+        [
+          0.0,
+          999.6601116362029
+        ],
+        [
+          650.6858752987239,
+          999.6601116362029
+        ],
+        [
+          650.6858752987239,
+          1273.1574904167908
+        ],
+        [
+          0.0,
+          1273.1574904167908
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          268.17954525167954,
+          639.9776549911594
+        ],
+        [
+          1227.1289833998646,
+          639.9776549911594
+        ],
+        [
+          1227.1289833998646,
+          1097.0009904912658
+        ],
+        [
+          268.17954525167954,
+          1097.0009904912658
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0572.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

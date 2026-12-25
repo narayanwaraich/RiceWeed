@@ -1,0 +1,102 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.4114,
+      "points": [
+        [
+          0.7310854090341081,
+          951.7427794670474
+        ],
+        [
+          362.3209471320056,
+          951.7427794670474
+        ],
+        [
+          362.3209471320056,
+          1388.6535812428606
+        ],
+        [
+          0.7310854090341081,
+          1388.6535812428606
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          403.2075074673741,
+          0.0
+        ],
+        [
+          1388.1179164499708,
+          0.0
+        ],
+        [
+          1388.1179164499708,
+          919.7968729903246
+        ],
+        [
+          403.2075074673741,
+          919.7968729903246
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          503.990673717768,
+          848.9856344433998
+        ],
+        [
+          725.4752920316516,
+          848.9856344433998
+        ],
+        [
+          725.4752920316516,
+          1484.3390523101984
+        ],
+        [
+          503.990673717768,
+          1484.3390523101984
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0602.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

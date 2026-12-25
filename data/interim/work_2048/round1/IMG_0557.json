@@ -1,0 +1,102 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.5759,
+      "points": [
+        [
+          0.1963495068202974,
+          53.630864376950626
+        ],
+        [
+          543.4986890428203,
+          53.630864376950626
+        ],
+        [
+          543.4986890428203,
+          635.3389272890898
+        ],
+        [
+          0.1963495068202974,
+          635.3389272890898
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          1133.7355238790506,
+          211.2962144118408
+        ],
+        [
+          1536.0,
+          211.2962144118408
+        ],
+        [
+          1536.0,
+          368.09293742368413
+        ],
+        [
+          1133.7355238790506,
+          368.09293742368413
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          270.804867005608,
+          1034.2859615485693
+        ],
+        [
+          1090.3179770016725,
+          1034.2859615485693
+        ],
+        [
+          1090.3179770016725,
+          2048.0
+        ],
+        [
+          270.804867005608,
+          2048.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0557.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

@@ -1,0 +1,102 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": 0.5392,
+      "points": [
+        [
+          590.9322759149841,
+          1542.5986933965848
+        ],
+        [
+          689.5830409558884,
+          1542.5986933965848
+        ],
+        [
+          689.5830409558884,
+          1648.6301272890194
+        ],
+        [
+          590.9322759149841,
+          1648.6301272890194
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          1260.8862220509566,
+          1944.38036857542
+        ],
+        [
+          1360.9567520483456,
+          1944.38036857542
+        ],
+        [
+          1360.9567520483456,
+          2048.0
+        ],
+        [
+          1260.8862220509566,
+          2048.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          327.84257041768734,
+          554.4852736977867
+        ],
+        [
+          746.0289235427397,
+          554.4852736977867
+        ],
+        [
+          746.0289235427397,
+          788.6301308725768
+        ],
+        [
+          327.84257041768734,
+          788.6301308725768
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0603.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

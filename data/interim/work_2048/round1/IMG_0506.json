@@ -1,0 +1,102 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.5286,
+      "points": [
+        [
+          0.0,
+          1014.0490808083382
+        ],
+        [
+          519.1697731138579,
+          1014.0490808083382
+        ],
+        [
+          519.1697731138579,
+          1918.1081017085494
+        ],
+        [
+          0.0,
+          1918.1081017085494
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          34.62233287905974
+        ],
+        [
+          806.0797692952927,
+          34.62233287905974
+        ],
+        [
+          806.0797692952927,
+          413.9849890233865
+        ],
+        [
+          0.0,
+          413.9849890233865
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          698.6640829612855,
+          785.8887917798111
+        ],
+        [
+          1322.1616058178429,
+          785.8887917798111
+        ],
+        [
+          1322.1616058178429,
+          1524.638482797533
+        ],
+        [
+          698.6640829612855,
+          1524.638482797533
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0506.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

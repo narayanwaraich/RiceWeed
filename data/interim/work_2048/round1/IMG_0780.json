@@ -1,0 +1,342 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.68,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          625.9179388526737,
+          0.0
+        ],
+        [
+          625.9179388526737,
+          393.55281081286864
+        ],
+        [
+          0.0,
+          393.55281081286864
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.6786,
+      "points": [
+        [
+          1327.2530622280342,
+          0.0
+        ],
+        [
+          1535.0,
+          0.0
+        ],
+        [
+          1535.0,
+          253.2691724749831
+        ],
+        [
+          1327.2530622280342,
+          253.2691724749831
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.3514,
+      "points": [
+        [
+          735.0,
+          0.0
+        ],
+        [
+          1090.0634108071129,
+          0.0
+        ],
+        [
+          1090.0634108071129,
+          380.45727308245006
+        ],
+        [
+          735.0,
+          380.45727308245006
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": 0.294,
+      "points": [
+        [
+          435.0,
+          0.0
+        ],
+        [
+          778.8592226850003,
+          0.0
+        ],
+        [
+          778.8592226850003,
+          420.6843550390847
+        ],
+        [
+          435.0,
+          420.6843550390847
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          732.3158586731374,
+          0.0
+        ],
+        [
+          732.3158586731374,
+          1426.5849214962002
+        ],
+        [
+          0.0,
+          1426.5849214962002
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          659.9260469601428,
+          0.0
+        ],
+        [
+          1536.0,
+          0.0
+        ],
+        [
+          1536.0,
+          1705.0728454448852
+        ],
+        [
+          659.9260469601428,
+          1705.0728454448852
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          363.3424283972274,
+          609.3649160940367
+        ],
+        [
+          1172.8069089048713,
+          609.3649160940367
+        ],
+        [
+          1172.8069089048713,
+          1598.9555200210107
+        ],
+        [
+          363.3424283972274,
+          1598.9555200210107
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          143.5095088397877,
+          90.89459875223929
+        ],
+        [
+          767.8189111684561,
+          90.89459875223929
+        ],
+        [
+          767.8189111684561,
+          1134.6512186715731
+        ],
+        [
+          143.5095088397877,
+          1134.6512186715731
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          72.48249415830287,
+          808.0412855360827
+        ],
+        [
+          504.519395062631,
+          808.0412855360827
+        ],
+        [
+          504.519395062631,
+          1574.046237352413
+        ],
+        [
+          72.48249415830287,
+          1574.046237352413
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          618.1563551337465,
+          1757.9552983079798
+        ],
+        [
+          701.8120314691596,
+          1757.9552983079798
+        ],
+        [
+          701.8120314691596,
+          2048.0
+        ],
+        [
+          618.1563551337465,
+          2048.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          344.3572426242666,
+          1828.6067897383614
+        ],
+        [
+          464.845986293757,
+          1828.6067897383614
+        ],
+        [
+          464.845986293757,
+          2048.0
+        ],
+        [
+          344.3572426242666,
+          2048.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0780.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}
