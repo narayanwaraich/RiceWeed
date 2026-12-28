@@ -1,0 +1,102 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          382.85082338186805
+        ],
+        [
+          903.1463255959696,
+          382.85082338186805
+        ],
+        [
+          903.1463255959696,
+          1349.1065029639935
+        ],
+        [
+          0.0,
+          1349.1065029639935
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          346.3493354899076,
+          471.530769781574
+        ],
+        [
+          1536.0,
+          471.530769781574
+        ],
+        [
+          1536.0,
+          1082.717280021897
+        ],
+        [
+          346.3493354899076,
+          1082.717280021897
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          1245.8209579916474,
+          1758.8127814217196
+        ],
+        [
+          1361.7074607596496,
+          1758.8127814217196
+        ],
+        [
+          1361.7074607596496,
+          1784.375096514794
+        ],
+        [
+          1245.8209579916474,
+          1784.375096514794
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0498.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536,
+  "description": ""
+}

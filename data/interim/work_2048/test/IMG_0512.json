@@ -1,0 +1,101 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          1034.3477219806305,
+          0.0
+        ],
+        [
+          1314.2825216807028,
+          0.0
+        ],
+        [
+          1314.2825216807028,
+          300.83238554091383
+        ],
+        [
+          1034.3477219806305,
+          300.83238554091383
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          1196.197841065114,
+          612.0976334598708
+        ],
+        [
+          1536.0,
+          612.0976334598708
+        ],
+        [
+          1536.0,
+          912.8152675275456
+        ],
+        [
+          1196.197841065114,
+          912.8152675275456
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          408.3592054765413,
+          728.485844714764
+        ],
+        [
+          1159.2920395764236,
+          728.485844714764
+        ],
+        [
+          1159.2920395764236,
+          1519.3052333744313
+        ],
+        [
+          408.3592054765413,
+          1519.3052333744313
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0512.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536
+}

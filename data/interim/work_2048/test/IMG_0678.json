@@ -1,0 +1,41 @@
+{
+  "version": "4.3.4",
+  "flags": {},
+  "checked": false,
+  "shapes": [
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          924.318022501828,
+          1371.8835126032395
+        ],
+        [
+          1470.9848439926184,
+          1371.8835126032395
+        ],
+        [
+          1470.9848439926184,
+          1867.0979470030297
+        ],
+        [
+          924.318022501828,
+          1867.0979470030297
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    }
+  ],
+  "imagePath": "IMG_0678.jpg",
+  "imageData": null,
+  "imageHeight": 2048,
+  "imageWidth": 1536
+}
