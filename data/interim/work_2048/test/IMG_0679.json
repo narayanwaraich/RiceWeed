@@ -32,10 +32,221 @@
       "flags": {},
       "attributes": {},
       "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          1193.0685974544858,
+          86.13334657843721
+        ],
+        [
+          1536.0,
+          86.13334657843721
+        ],
+        [
+          1536.0,
+          865.1251764727423
+        ],
+        [
+          1193.0685974544858,
+          865.1251764727423
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          926.9753762220274,
+          0.0
+        ],
+        [
+          1142.738403684582,
+          0.0
+        ],
+        [
+          1142.738403684582,
+          281.1824942628215
+        ],
+        [
+          926.9753762220274,
+          281.1824942628215
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          188.78671806205517,
+          186.2961807759878
+        ],
+        [
+          702.0555652434458,
+          186.2961807759878
+        ],
+        [
+          702.0555652434458,
+          622.7412767568765
+        ],
+        [
+          188.78671806205517,
+          622.7412767568765
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          48.84342281711315,
+          144.6424321936475
+        ],
+        [
+          652.83907627051,
+          144.6424321936475
+        ],
+        [
+          652.83907627051,
+          699.2553467775912
+        ],
+        [
+          48.84342281711315,
+          699.2553467775912
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          434.52036412423695,
+          0.0
+        ],
+        [
+          1015.3779437446826,
+          0.0
+        ],
+        [
+          1015.3779437446826,
+          212.2898410667674
+        ],
+        [
+          434.52036412423695,
+          212.2898410667674
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "weed",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          894.1827552044192
+        ],
+        [
+          1267.1831954319923,
+          894.1827552044192
+        ],
+        [
+          1267.1831954319923,
+          1753.0
+        ],
+        [
+          0.0,
+          1753.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
+    },
+    {
+      "review_status": "pending",
+      "label": "rice",
+      "score": null,
+      "points": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1536.0,
+          0.0
+        ],
+        [
+          1536.0,
+          2048.0
+        ],
+        [
+          0.0,
+          2048.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "difficult": false,
+      "shape_type": "rectangle",
+      "flags": {},
+      "attributes": {},
+      "kie_linking": []
     }
   ],
   "imagePath": "IMG_0679.jpg",
   "imageData": null,
   "imageHeight": 2048,
-  "imageWidth": 1536
+  "imageWidth": 1536,
+  "description": ""
 }
